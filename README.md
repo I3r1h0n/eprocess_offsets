@@ -3,6 +3,7 @@ List of eprocess offsets for UniqueProcessID, ActiveProcessList, PEB, Protection
 
 | Windows Version            | Build Number | Token | Active Process Links | PID   | PEB   | Protection |
 |----------------------------|--------------|-------|----------------------|-------|-------|------------|
+| Windows 11 26H2            | 26200        | 0x248 | 0x1d8                | 0x1d0 | 0x2e0 | 0x5fa      |
 | Windows 11 25H2            | 26200        | 0x248 | 0x1d8                | 0x1d0 | 0x2e0 | 0x5fa      |
 | Windows 11 24H2            | 26100        | 0x248 | 0x1d8                | 0x1d0 | 0x2e0 | 0x5fa      |  
 | Windows 11 23H2            | 22631        | 0x4b8 | 0x448                | 0x440 | 0x550 | 0x87a      |
@@ -26,6 +27,8 @@ List of eprocess offsets for UniqueProcessID, ActiveProcessList, PEB, Protection
 | Windows 10 1507            | 10240        | 0x358 | 0x2f0                | 0x2e8 | 0x3f8 | 0x6aa      |
 
 _All info was taken from [vergilius project](https://www.vergiliusproject.com) and partly from [ntdiff](https://ntdiff.github.io). Big shout out to them._
+
+Newest 26H2 build offsets were verified using my new tool - [Cocytus](https://github.com/I3r1h0n/Cocytus).
 
 I've also created a xlsx file, and made it colorful, so you can easier see all changes happend to eprocess offsets.
 
