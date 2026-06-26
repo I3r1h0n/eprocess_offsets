@@ -3,7 +3,7 @@ List of eprocess offsets for UniqueProcessID, ActiveProcessList, PEB, Protection
 
 | Windows Version            | Build Number | Token | Active Process Links | PID   | PEB   | Protection |
 |----------------------------|--------------|-------|----------------------|-------|-------|------------|
-| Windows 11 26H2            | 26200        | 0x248 | 0x1d8                | 0x1d0 | 0x2e0 | 0x5fa      |
+| Windows 11 26H2            | 28000        | 0x248 | 0x1d8                | 0x1d0 | 0x2e0 | 0x5fa      |
 | Windows 11 25H2            | 26200        | 0x248 | 0x1d8                | 0x1d0 | 0x2e0 | 0x5fa      |
 | Windows 11 24H2            | 26100        | 0x248 | 0x1d8                | 0x1d0 | 0x2e0 | 0x5fa      |  
 | Windows 11 23H2            | 22631        | 0x4b8 | 0x448                | 0x440 | 0x550 | 0x87a      |
