@@ -16,7 +16,7 @@ List of eprocess offsets for UniqueProcessID, ActiveProcessList, PEB, Protection
 | Windows 10 21H1            | 19043        | 0x4b8 | 0x448                | 0x440 | 0x550 | 0x87a      |
 | Windows 10 20H2            | 19042        | 0x4b8 | 0x448                | 0x440 | 0x550 | 0x87a      |
 | Windows 10 20H1            | 19041        | 0x4b8 | 0x448                | 0x440 | 0x550 | 0x87a      |
-| Windows 10 19H2            | 18362        | 0x360 | 0x2f0                | 0x2e8 | 0x3f8 | 0x6fa      |
+| Windows 10 19H2            | 18363        | 0x360 | 0x2f0                | 0x2e8 | 0x3f8 | 0x6fa      |
 | Windows 10 19H1            | 18362        | 0x360 | 0x2f0                | 0x2e8 | 0x3f8 | 0x6fa      |
 | Windows 10 1809            | 17763        | 0x358 | 0x2e8                | 0x2e0 | 0x3f8 | 0x6ca      |
 | Windows 10 1803            | 17134        | 0x358 | 0x2e8                | 0x2e0 | 0x3f8 | 0x6ca      |
